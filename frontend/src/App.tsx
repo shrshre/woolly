@@ -1,4 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import { AuthProvider } from "./auth/AuthContext";
 import { SavedPatternsProvider } from "./auth/SavedPatternsContext";
 import { Nav } from "./components/Nav";
@@ -61,6 +62,7 @@ export default function App() {
         </footer>
         </BrowserRouter>
       </SavedPatternsProvider>
+      <Analytics />
     </AuthProvider>
   );
 }
